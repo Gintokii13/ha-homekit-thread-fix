@@ -20,7 +20,7 @@ The pairing itself succeeds. Right after pair setup, the accessory announces its
 
 It changes one method of aiohomekit at runtime: the CoAP session is only rebuilt if the address it is using is no longer announced by the accessory or the port has changed. Real address changes are still handled as before. Nothing else is modified.
 
-The same change has been proposed upstream in aiohomekit. Once it is part of a Home Assistant release, you can remove this integration.
+The same fix is proposed upstream in [Jc2k/aiohomekit#618](https://github.com/Jc2k/aiohomekit/pull/618). Once it is part of a Home Assistant release, you can remove this integration.
 
 ## Installation
 
