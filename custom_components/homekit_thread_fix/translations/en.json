@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HomeKit Thread Pairing Fix",
+        "description": "Prevents HomeKit-over-Thread pairings from being dropped right after pair setup. Nothing to configure."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured."
+    }
+  }
+}
